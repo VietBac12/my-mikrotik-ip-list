@@ -1,4 +1,4 @@
-# VN & Google IP List - Updated: 2026-12-01 13:10:48.162043
+# VN & Google IP List - Updated: 2026-12-01 20:31:39.000899
 
 /ip firewall address-list
 remove [find list=vn_ipv4]
